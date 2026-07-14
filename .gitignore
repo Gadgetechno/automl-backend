@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Database
+*.db
+*.sqlite3
+
+# Data files (keep structure but not content)
+data/uploads/*
+data/models/*
+data/exports/*
+data/charts/*
+!data/uploads/.gitkeep
+!data/models/.gitkeep
+!data/exports/.gitkeep
+!data/charts/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# cloudflared
+cloudflared.exe
